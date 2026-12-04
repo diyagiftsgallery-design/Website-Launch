@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Diya Gifts Gallery | Handpicked Gifts for Heartfelt Moments</title>
+<meta name="description" content="Diya Gifts Gallery — curated hampers, personalised gifts and festive specials, shipped all over India, wrapped with love.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="Logo/Logo.jpeg" type="image/jpeg">
+</head>
+<body>
+
+<!-- ===== Decorative grain overlay ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Diya Gifts Gallery — home">
+      <img src="Logo/Logo.jpeg" alt="Diya Gifts Gallery logo" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <button class="nav-close" id="navClose" type="button" aria-label="Close navigation menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <ul>
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== Header actions: User Login + Add to Cart =====
+         Icon-only buttons (like Amazon / Flipkart). Change the href
+         values below if your login / cart pages use different file
+         names. The cart badge (#cartCount) stays hidden while the
+         count is 0 and is updated by updateCartBadge() in the script
+         at the bottom of this page. -->
+    <div class="header-actions">
+      <a href="php/register.php" class="icon-btn" id="loginLink" aria-label="Login or create account" title="Login">
+        <i class="fa-regular fa-user"></i>
+      </a>
+      <a href="cart.html" class="icon-btn" id="cartLink" aria-label="View cart" title="Cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-badge" id="cartCount" hidden>0</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Dimmed backdrop behind the open mobile dropdown; tap to close -->
+  <div class="nav-overlay" id="navOverlay" hidden></div>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-frame" aria-hidden="true"></div>
+
+    <!-- ===== Gift Ribbon Marquee =====
+         A full-width, infinitely-scrolling strip of gift-themed badges
+         that sits in the open space above the eyebrow line. Content is
+         duplicated once inside the track so the loop is seamless: the
+         track animates exactly -50% (the width of one copy) before
+         resetting to 0. Decorative only, so it's hidden from screen
+         readers; nothing here is unique content. -->
+    <div class="gift-marquee" aria-hidden="true">
+      <div class="gift-marquee-track">
+        <div class="gift-marquee-group">
+          <span class="gift-marquee-item"><i class="fa-solid fa-gift"></i>Gift Wrapping</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-heart"></i>Made with Love</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-wand-magic-sparkles"></i>Personalised Touch</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-gifts"></i>Festive Hampers</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-ribbon"></i>Handpicked Quality</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-truck-fast"></i>Ships Pan-India</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-hand-holding-heart"></i>Thoughtful Surprises</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-star"></i>Cherished Moments</span>
+        </div>
+        <div class="gift-marquee-group">
+          <span class="gift-marquee-item"><i class="fa-solid fa-gift"></i>Gift Wrapping</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-heart"></i>Made with Love</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-wand-magic-sparkles"></i>Personalised Touch</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-gifts"></i>Festive Hampers</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-ribbon"></i>Handpicked Quality</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-truck-fast"></i>Ships Pan-India</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-hand-holding-heart"></i>Thoughtful Surprises</span>
+          <span class="gift-marquee-item"><i class="fa-solid fa-star"></i>Cherished Moments</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-inner">
+
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Handpicked Gifts &middot; Heartfelt Moments</p>
+        <h1 class="hero-title">Every gift tells<br><em>your</em> story.</h1>
+        <p class="hero-text">
+          At Diya Gifts Gallery, we curate and hand-wrap gifts that turn ordinary
+          occasions into cherished memories — personalised keepsakes, festive
+          hampers and thoughtful little surprises, all made with heart.
+        </p>
+
+        <div class="shipping-badge">
+          <span class="shipping-text">We ship all over India — every state, every pincode.</span>
+          <span class="truck-track" aria-hidden="true">
+            <span class="truck-road"></span>
+            <span class="truck-drive-wrap">
+              <span class="truck-puff"></span>
+              <span class="truck-puff truck-puff-2"></span>
+              <i class="fa-solid fa-truck-fast truck-icon"></i>
+            </span>
+          </span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="products.html" class="btn btn-primary btn-explore" aria-label="Explore our gifts — view all products">
+            <span>Explore Our Gifts</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </a>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">1000+</span><span class="stat-label">Gifts Delivered</span></div>
+          <div class="stat"><span class="stat-num">4.2<i class="fa-solid fa-star"></i></span><span class="stat-label">Customer Rating</span></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Handpicked &amp; Wrapped</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="ribbon-glow" aria-hidden="true"></div>
+        <div class="hero-image-wrap">
+          <div class="hero-image-card">
+            <img src="Logo/HomeImg.jpeg" alt="Diya Gifts Gallery — curated gifting ideas including portraits, accessories, frames, covers and hampers" class="hero-img">
+          </div>
+          <span class="tag tag-1"><i class="fa-solid fa-gift"></i> Gift Wrapping</span>
+          <span class="tag tag-2"><i class="fa-solid fa-heart"></i> Made with Love</span>
+          <span class="tag tag-3"><i class="fa-solid fa-earth-asia"></i> Ships Pan-India</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ===== TRUST STRIP ===== -->
+  <section class="trust-strip" data-reveal>
+    <div class="trust-item">
+      <i class="fa-solid fa-hand-holding-heart"></i>
+      <div><h3>Curated with Care</h3><p>Every piece hand-selected, never mass produced</p></div>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-box-open"></i>
+      <div><h3>Signature Wrapping</h3><p>Complimentary premium gift wrap on every order</p></div>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-clock"></i>
+      <div><h3>Timely Delivery</h3><p>On-time, every time — because moments can't wait</p></div>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-truck-fast"></i>
+      <div><h3>Shipping All Over India</h3><p>From metros to small towns, we deliver to every corner of the country</p></div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORY TEASER ===== -->
+  <section class="collections">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span>What We Curate</p>
+      <h2>A little something<br>for every occasion</h2>
+    </div>
+
+    <div class="collection-grid">
+
+      <article class="collection-card" data-reveal>
+        <div class="card-media">
+          <img src="images/Personalized.png" alt="Personalised photo frame and monogrammed keepsake gifts" class="card-img" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Personalised Gifts</span>
+          <h3>Personalised Gifts</h3>
+          <p>Names, photos and monograms turned into keepsakes they'll treasure.</p>
+        </div>
+      </article>
+
+      <article class="collection-card" data-reveal>
+        <div class="card-media">
+          <img src="images/GiftHampers.png" alt="Beautifully styled gift hamper basket" class="card-img" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Gift Hampers</span>
+          <h3>Gift Hampers</h3>
+          <p>Beautifully styled hampers for birthdays, weddings and welcome gifts.</p>
+        </div>
+      </article>
+
+      <article class="collection-card" data-reveal>
+        <div class="card-media">
+          <img src="images/Portrait-painting.png" alt="Diwali diyas and festive décor" class="card-img" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Painting & Portraits</span>
+          <h3>Portrait & Paintings</h3>
+          <p>Diyas, décor and hampers to light up Diwali, Rakhi and every festival.</p>
+        </div>
+      </article>
+
+      <article class="collection-card" data-reveal>
+        <div class="card-media">
+          <img src="images/HomeDecor.png" alt="Warm home décor accent pieces" class="card-img" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Home &amp; Décor</span>
+          <h3>Home &amp; Décor</h3>
+          <p>Charming decorative pieces that bring warmth to any space.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== DELIVERY LOCATIONS =====
+       A wrapping "chip cloud" of delivery destinations rather than a
+       fixed grid or a single-row route — this is the layout that
+       scales. Each place is one small pill; pills wrap onto as many
+       rows as needed, so going from 5 locations to 10, 20, or 50 is
+       just adding more <span> chips, no layout rework required.
+       USA gets the gold "Worldwide" treatment so it still stands out
+       as the one international stop among the Indian cities/states. -->
+  <section class="delivery-locations" data-reveal>
+    <div class="delivery-head">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>Where We've Delivered</p>
+      <h2>Gifts delivered near and far</h2>
+      <p class="delivery-intro">A growing list of places our hampers and keepsakes have already reached.</p>
+    </div>
+
+    <div class="delivery-chips">
+      <span class="delivery-chip delivery-chip--intl">
+        <i class="fa-solid fa-earth-americas"></i>USA
+        <em>Worldwide</em>
+      </span>
+      <span class="delivery-chip"><i class="fa-solid fa-location-dot"></i>Gujarat</span>
+      <span class="delivery-chip"><i class="fa-solid fa-location-dot"></i>Pune</span>
+      <span class="delivery-chip"><i class="fa-solid fa-location-dot"></i>Mumbai</span>
+      <span class="delivery-chip"><i class="fa-solid fa-location-dot"></i>Hyderabad</span>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOMER REVIEWS =====
+       Reviews are stored in the same Google Sheet used by the contact
+       form (a separate "Reviews" tab), via the same Apps Script Web
+       App. Existing reviews are fetched with JSONP (a <script> tag,
+       not fetch) because Apps Script doGet responses aren't readable
+       cross-origin with plain fetch — JSONP sidesteps that cleanly.
+       New reviews are posted the same "fire and forget" way the
+       contact form uses (mode: 'no-cors'), then shown immediately by
+       optimistically prepending a card to the grid. -->
+  <section class="reviews-section" data-reveal>
+    <div class="reviews-head">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>Customer Love</p>
+      <h2>What our customers say</h2>
+      <p class="reviews-intro">Real words from real people who've received a Diya Gifts Gallery gift.</p>
+      <button type="button" class="btn btn-primary" id="openReviewModal">
+        <span>Add Your Review</span>
+        <i class="fa-solid fa-pen"></i>
+      </button>
+    </div>
+
+    <div class="reviews-grid" id="reviewsGrid">
+      <p class="reviews-status" id="reviewsStatus">Loading reviews…</p>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE / STORY STRIP ===== -->
+  <section class="story" data-reveal>
+    <div class="story-inner">
+      <i class="fa-solid fa-quote-left story-quote-icon"></i>
+      <p class="story-quote">
+        "We believe a gift isn't just an object — it's a feeling, wrapped up and
+        handed over. That's the feeling we bottle at Diya Gifts Gallery."
+      </p>
+      <p class="story-sign">— Team Diya Gifts Gallery</p>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner" data-reveal>
+    <div class="cta-inner">
+      <h2>Looking for something<br>special?</h2>
+      <p>Tell us the occasion, and we'll help you find (or create) the perfect gift — delivered anywhere in India.</p>
+      <a href="contact.html" class="btn btn-primary btn-light">
+        <span>Contact Us</span>
+        <i class="fa-solid fa-arrow-right-long"></i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-top">
+
+    <div class="footer-brand">
+      <img src="Logo/Logo.jpeg" alt="Diya Gifts Gallery logo" class="footer-logo">
+      <p>Handpicked gifts for heartfelt moments — curated, wrapped and shipped all over India with love.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Get in Touch</h4>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Sangli, Maharashtra, India</li>
+        <li><i class="fa-solid fa-envelope"></i> diyagiftsgallery@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> +91 74989 81334</li>
+        <li><i class="fa-solid fa-truck-fast"></i> Shipping all over India</li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Along</h4>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/diya_gifts_gallery/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram" class="social-btn instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube" class="social-btn youtube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Diya Gifts Gallery. All rights reserved.</p>
+    <p class="footer-credit">
+      <span class="credit-text">Designed & Developed by <span>Prajwal Shendge</span></span>
+      <span class="credit-social">
+        <a href="https://www.linkedin.com/in/prajwal-shendge/" target="_blank" rel="noopener noreferrer" aria-label="Prajwal Shendge on LinkedIn" class="credit-social-btn linkedin">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.instagram.com/prajwalshendge22/" target="_blank" rel="noopener noreferrer" aria-label="Prajwal Shendge on Instagram" class="credit-social-btn instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="mailto:prajwalshendge22@gmail.com" aria-label="Email Prajwal Shendge" class="credit-social-btn gmail">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </span>
+    </p>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ===== ADD REVIEW MODAL ===== -->
+<div class="review-modal-overlay" id="reviewModalOverlay" hidden>
+  <div class="review-modal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <button type="button" class="review-modal-close" id="reviewModalClose" aria-label="Close review form">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <p class="eyebrow"><span class="eyebrow-dot"></span>Share Your Experience</p>
+    <h3 id="reviewModalTitle">Add Your Review</h3>
+
+    <form class="review-form" id="reviewForm" novalidate>
+      <div class="form-group">
+        <label for="reviewName">Your Name</label>
+        <input type="text" id="reviewName" name="name" required autocomplete="name">
+      </div>
+
+      <div class="form-group">
+      <label for="reviewLocation">Your City</label>
+      <input type="text" id="reviewLocation" name="location" placeholder="Sangli" autocomplete="address-level2">
+      </div>
+
+      <div class="form-group">
+        <label>Your Rating</label>
+        <div class="star-rating" id="starRating" role="radiogroup" aria-label="Rating out of 5">
+          <i class="fa-solid fa-star" data-value="1" role="radio" aria-checked="false" aria-label="1 star" tabindex="0"></i>
+          <i class="fa-solid fa-star" data-value="2" role="radio" aria-checked="false" aria-label="2 stars" tabindex="0"></i>
+          <i class="fa-solid fa-star" data-value="3" role="radio" aria-checked="false" aria-label="3 stars" tabindex="0"></i>
+          <i class="fa-solid fa-star" data-value="4" role="radio" aria-checked="false" aria-label="4 stars" tabindex="0"></i>
+          <i class="fa-solid fa-star" data-value="5" role="radio" aria-checked="true" aria-label="5 stars" tabindex="0"></i>
+        </div>
+        <input type="hidden" id="reviewRatingInput" name="rating" value="5">
+      </div>
+
+      <div class="form-group">
+        <label for="reviewText">Your Review</label>
+        <textarea id="reviewText" name="review" rows="4" placeholder="Tell us about your experience..." required></textarea>
+      </div>
+
+      <input type="hidden" name="formType" value="review">
+
+      <button type="submit" class="btn btn-primary review-submit">
+        <span>Submit Review</span>
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+
+      <p class="form-note" id="reviewFormNote" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<script>
+  // ===== Current year in footer =====
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ===== Cart badge =====
+  // Shows a small count bubble on the cart icon. The badge stays hidden
+  // while the cart is empty. When you build the cart page later, either
+  // store your cart as a JSON array under localStorage key "dgg_cart"
+  // (the badge counts the items), or simply call
+  // updateCartBadge(n) yourself with the item count.
+  const cartCountEl = document.getElementById('cartCount');
+
+  function updateCartBadge(count) {
+    if (!cartCountEl) return;
+
+    if (typeof count !== 'number') {
+      count = 0;
+      try {
+        const stored = JSON.parse(localStorage.getItem('dgg_cart') || '[]');
+        count = Array.isArray(stored) ? stored.length : 0;
+      } catch (err) {
+        count = 0;
+      }
+    }
+
+    cartCountEl.textContent = count > 99 ? '99+' : String(count);
+    cartCountEl.hidden = count <= 0;
+  }
+
+  updateCartBadge();
+
+  // Keep the badge in sync if the cart changes in another tab
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'dgg_cart') updateCartBadge();
+  });
+
+  // ===== Mobile nav (compact dropdown card, not full screen) =====
+  const navToggle  = document.getElementById('navToggle');
+  const navClose   = document.getElementById('navClose');
+  const mainNav    = document.getElementById('mainNav');
+  const navOverlay = document.getElementById('navOverlay');
+  const navLinks   = document.querySelectorAll('.main-nav a');
+
+  const isNavOpen = () => mainNav.classList.contains('open');
+
+  function openNav() {
+    mainNav.classList.add('open');
+    navToggle.classList.add('open');
+    navToggle.setAttribute('aria-expanded', 'true');
+    navOverlay.hidden = false;
+    // next frame so the fade-in transition actually runs
+    requestAnimationFrame(() => navOverlay.classList.add('show'));
+    document.body.classList.add('nav-lock');
+  }
+
+  function closeNav() {
+    mainNav.classList.remove('open');
+    navToggle.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navOverlay.classList.remove('show');
+    document.body.classList.remove('nav-lock');
+    window.setTimeout(() => {
+      if (!isNavOpen()) navOverlay.hidden = true;
+    }, 300);
+  }
+
+  navToggle.addEventListener('click', () => {
+    isNavOpen() ? closeNav() : openNav();
+  });
+
+  navClose.addEventListener('click', closeNav);
+  navOverlay.addEventListener('click', closeNav);
+
+  // Esc key closes the menu
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isNavOpen()) closeNav();
+  });
+
+  // Close mobile nav whenever a link is chosen
+  navLinks.forEach(link => link.addEventListener('click', closeNav));
+
+  // If the viewport is resized past the mobile breakpoint while the menu
+  // is open (e.g. rotating a tablet or a foldable), reset it cleanly
+  const mobileBreakpoint = window.matchMedia('(min-width: 861px)');
+  mobileBreakpoint.addEventListener('change', (e) => {
+    if (e.matches && isNavOpen()) closeNav();
+  });
+
+  // ===== Header shrink on scroll =====
+  const header = document.getElementById('siteHeader');
+  const backToTop = document.getElementById('backToTop');
+
+  const onScroll = () => {
+    if (window.scrollY > 40) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+    if (window.scrollY > 500) {
+      backToTop.classList.add('show');
+    } else {
+      backToTop.classList.remove('show');
+    }
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // ===== Back to top =====
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ===== Scroll reveal animation =====
+  const revealEls = document.querySelectorAll('[data-reveal]');
+
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+  } else {
+    // Fallback: show everything immediately
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+
+  // ===== Respect reduced motion =====
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion) {
+    document.documentElement.classList.add('reduced-motion');
+  }
+
+  // =========================================================
+  // ===== CUSTOMER REVIEWS (Google Sheets via Apps Script) =====
+  // =========================================================
+  //
+  // Uses the SAME Apps Script Web App deployment as the contact form.
+  // The script tells contact submissions and review submissions apart
+  // using a hidden "formType" field, and stores reviews in a separate
+  // "Reviews" sheet tab (auto-created by the script if missing).
+  const GOOGLE_SHEETS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyUiOFzHXuqKMsqGqJp6suej-RZkJP8zpHd1JIeLhncRG3IHjGx10q-mt538NKDZtrz/exec';
+
+  const reviewsGrid        = document.getElementById('reviewsGrid');
+  const reviewsStatus      = document.getElementById('reviewsStatus');
+  const openReviewModalBtn = document.getElementById('openReviewModal');
+  const reviewModalOverlay = document.getElementById('reviewModalOverlay');
+  const reviewModalClose   = document.getElementById('reviewModalClose');
+  const reviewForm         = document.getElementById('reviewForm');
+  const reviewFormNote     = document.getElementById('reviewFormNote');
+  const starRating         = document.getElementById('starRating');
+  const reviewRatingInput  = document.getElementById('reviewRatingInput');
+  const reviewNameInput    = document.getElementById('reviewName');
+
+  // ----- escape any user-entered text before it goes into innerHTML -----
+  function escapeHtml(str) {
+    const div = document.createElement('div');
+    div.textContent = str == null ? '' : String(str);
+    return div.innerHTML;
+  }
+
+  function formatReviewDate(timestamp) {
+    if (!timestamp) return '';
+    const d = new Date(timestamp);
+    if (isNaN(d.getTime())) return '';
+    return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  function renderReviewCard(review) {
+  const name     = escapeHtml(review.name || 'Anonymous');
+  const location = escapeHtml(review.location || '');
+  const text     = escapeHtml(review.review || '');
+  const rating   = Math.max(1, Math.min(5, parseInt(review.rating, 10) || 5));
+  const initial  = name.trim().charAt(0).toUpperCase() || 'D';
+  const dateStr  = formatReviewDate(review.timestamp);
+  const stars    = '<i class="fa-solid fa-star"></i>'.repeat(rating) +
+                    '<i class="fa-regular fa-star"></i>'.repeat(5 - rating);
+
+  return (
+    '<article class="review-card">' +
+      '<div class="review-card-top">' +
+        '<span class="review-avatar">' + initial + '</span>' +
+        '<div class="review-card-heading">' +
+          '<h4 class="review-name">' + name + '</h4>' +
+          (location ? '<p class="review-location"><i class="fa-solid fa-location-dot"></i> ' + location + '</p>' : '') +
+          '<div class="review-stars">' + stars + '</div>' +
+        '</div>' +
+      '</div>' +
+      '<p class="review-text">' + text + '</p>' +
+      (dateStr ? '<span class="review-date">' + dateStr + '</span>' : '') +
+    '</article>'
+  );
+}
+
+  function renderReviews(reviews) {
+    if (!reviewsGrid) return;
+
+    if (!reviews || reviews.length === 0) {
+      reviewsGrid.innerHTML = '<p class="reviews-status">Be the first to share your experience!</p>';
+      return;
+    }
+
+    reviewsGrid.innerHTML = reviews.map(renderReviewCard).join('');
+  }
+
+  // ----- fetch existing reviews via JSONP -----
+  // Plain fetch() to an Apps Script GET endpoint gets blocked by CORS
+  // from a different origin (GitHub Pages). Loading it as a <script>
+  // tag sidesteps that entirely, which is why the endpoint is asked
+  // to wrap its JSON in a callback function.
+  function fetchReviews() {
+    return new Promise((resolve, reject) => {
+      const callbackName = '__reviewsCallback_' + Date.now();
+      const script = document.createElement('script');
+
+      const cleanup = () => {
+        delete window[callbackName];
+        script.remove();
+      };
+
+      window[callbackName] = function (data) {
+        cleanup();
+        resolve(data);
+      };
+
+      script.onerror = () => {
+        cleanup();
+        reject(new Error('Failed to load reviews'));
+      };
+
+      script.src = GOOGLE_SHEETS_ENDPOINT + '?action=getReviews&callback=' + callbackName;
+      document.body.appendChild(script);
+    });
+  }
+
+  function loadReviews() {
+    if (!reviewsGrid || GOOGLE_SHEETS_ENDPOINT.includes('YOUR_DEPLOYMENT_ID')) return;
+
+    fetchReviews()
+      .then((reviews) => renderReviews(reviews))
+      .catch((err) => {
+        console.error('Could not load reviews:', err);
+        if (reviewsStatus) {
+          reviewsStatus.textContent = 'Could not load reviews right now. Please refresh to try again.';
+        }
+      });
+  }
+
+  loadReviews();
+
+  // ----- modal open / close -----
+  function openReviewForm() {
+    if (!reviewModalOverlay) return;
+    reviewModalOverlay.hidden = false;
+    requestAnimationFrame(() => reviewModalOverlay.classList.add('show'));
+    document.body.classList.add('nav-lock');
+    if (reviewNameInput) reviewNameInput.focus();
+  }
+
+  function closeReviewForm() {
+    if (!reviewModalOverlay) return;
+    reviewModalOverlay.classList.remove('show');
+    document.body.classList.remove('nav-lock');
+    window.setTimeout(() => {
+      reviewModalOverlay.hidden = true;
+    }, 300);
+  }
+
+  if (openReviewModalBtn) openReviewModalBtn.addEventListener('click', openReviewForm);
+  if (reviewModalClose)   reviewModalClose.addEventListener('click', closeReviewForm);
+  if (reviewModalOverlay) {
+    reviewModalOverlay.addEventListener('click', (e) => {
+      if (e.target === reviewModalOverlay) closeReviewForm();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && reviewModalOverlay && !reviewModalOverlay.hidden) closeReviewForm();
+  });
+
+  // ----- star rating picker -----
+  if (starRating) {
+    const starEls = Array.from(starRating.querySelectorAll('i'));
+
+    function setStars(value) {
+      starEls.forEach((star) => {
+        const starValue = parseInt(star.dataset.value, 10);
+        const filled = starValue <= value;
+        star.classList.toggle('fa-solid', filled);
+        star.classList.toggle('fa-regular', !filled);
+        star.setAttribute('aria-checked', starValue === value ? 'true' : 'false');
+      });
+      reviewRatingInput.value = String(value);
+    }
+
+    starEls.forEach((star) => {
+      star.addEventListener('click', () => setStars(parseInt(star.dataset.value, 10)));
+      star.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setStars(parseInt(star.dataset.value, 10));
+        }
+      });
+    });
+
+    setStars(5); // sensible default
+  }
+
+  // ----- submit a new review -----
+  if (reviewForm) {
+    reviewForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      if (!reviewForm.checkValidity()) {
+        reviewForm.reportValidity();
+        return;
+      }
+
+      if (GOOGLE_SHEETS_ENDPOINT.includes('YOUR_DEPLOYMENT_ID')) {
+        reviewFormNote.textContent = 'Reviews are not connected yet — add your Google Apps Script URL in the code.';
+        reviewFormNote.classList.remove('success');
+        reviewFormNote.classList.add('show', 'error');
+        return;
+      }
+
+      const submitBtn = reviewForm.querySelector('.review-submit');
+      submitBtn.disabled = true;
+      submitBtn.classList.add('is-sending');
+      reviewFormNote.classList.remove('show', 'success', 'error');
+
+      const formData = new FormData(reviewForm);
+
+      // Apps Script Web Apps don't return CORS headers for fetch to read,
+      // so this is sent in 'no-cors' mode — the response can't be read,
+      // but the data still reaches the Sheet. Any request that doesn't
+      // throw a network error is treated as a success.
+      fetch(GOOGLE_SHEETS_ENDPOINT, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: formData
+      })
+        .then(() => {
+          // Show the new review immediately without waiting for a reload —
+          // it's already been written to the Sheet in the background.
+          const newReview = {
+            name: formData.get('name'),
+            location: formData.get('location'),
+            review: formData.get('review'),
+            rating: formData.get('rating'),
+            timestamp: new Date().toISOString()
+          };
+
+          const emptyState = reviewsGrid.querySelector('.reviews-status');
+          if (emptyState) reviewsGrid.innerHTML = '';
+          reviewsGrid.insertAdjacentHTML('afterbegin', renderReviewCard(newReview));
+
+          reviewFormNote.textContent = 'Thank you! Your review has been posted.';
+          reviewFormNote.classList.add('show', 'success');
+          reviewForm.reset();
+          if (starRating) {
+            const fiveStar = starRating.querySelector('[data-value="5"]');
+            if (fiveStar) fiveStar.click();
+          }
+
+          window.setTimeout(closeReviewForm, 1200);
+        })
+        .catch((err) => {
+          console.error('Review submission failed:', err);
+          reviewFormNote.textContent = 'Something went wrong posting your review. Please try again.';
+          reviewFormNote.classList.add('show', 'error');
+        })
+        .finally(() => {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('is-sending');
+        });
+    });
+  }
+</script>
+
+</body>
+</html>
